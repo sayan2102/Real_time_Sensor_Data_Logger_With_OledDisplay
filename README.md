@@ -5,5 +5,5 @@ Shows live movement numbers from an MPU6050 sensor on a 128x64 OLED screen.
 ## Wires
 - **SDA** -> GPIO 20
 - **SCL** -> GPIO 21
-- **VCC** -> 3.3V
+- **VCC** -> 5V
 - **GND** -> GND
